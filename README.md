@@ -7,13 +7,12 @@
 
 ## Skills I'm Building
 - Git and GitHub
-- ["java" "Python"]
 
 ## Current Projects
-- [Project name](
+- Computer programming course at iyf
 
 ## How to Reach Me
 - Email: [humngugi04@gmail.com]
 - LinkedIn: [www.linkedin.com/in/humphrey-njoroge-a62a69223]--
-**humngugi/humngugi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
